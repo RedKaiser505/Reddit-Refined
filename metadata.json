@@ -1,0 +1,6 @@
+{
+  "name": "RedditRefined",
+  "description": "All-in-one userscript builder, performance de-bloater, and live sh.reddit.com simulator replacing Redgifs Embed Tweaks, Gallery Arrow Navigation, and Infinite Scroll.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
